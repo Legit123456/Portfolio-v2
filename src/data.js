@@ -39,9 +39,9 @@ export const PROJECTS = [
   },
   {
     id: 3,
-    title: "CBT Practice App",
+    title: "CBT Practice App (Upcoming)",
     description: "A JAMB/WAEC practice platform for students. Features a timer, score tracking, and subject selection.",
-    tech: ["JavaScript", "HTML/CSS", "Local Storage"],
+    tech: ["React", "Vite", "Tailwind", "Node.js", "Express", "MongoDB", "Axios"],
     link: "#",
     github: "#"
   },

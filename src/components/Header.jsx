@@ -45,7 +45,7 @@ const Header = () => {
 
         <Link 
           to="/projects"
-          className="text-[var(--text-main)] font-bold hover:text-[var(--brand-green)] transition-colors"
+          className="text-(--text-main) font-bold hover:text-(--brand-green) transition-colors border rounded py-1 px-3 border-(--brang-green)"
         >
           Projects
         </Link>
